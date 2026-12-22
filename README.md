@@ -6,7 +6,7 @@ Repository containing all five unit-wise practicals for the Web Development Labo
 - **College:** Rungta International Skills University, Bhilai
 - **School:** School of Computer Science and Engineering
 - **Subject:** Web Development: HTML, CSS, and JavaScript
-- **Subject Code:** RU-100-01-00002-V2 (Set B)
+- **Subject Code:** RU-100-01-00002-V2
 - **Name:** Aashutosh Singh
 - **ERP ID:** RU-26-01436
 
