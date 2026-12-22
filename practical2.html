@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rungta TechFest 2026 - Event Registration</title>
+</head>
+<body>
+    <header>
+        <h1>Rungta TechFest 2026 - Online Event Registration</h1>
+        <p>Join us for the annual technical and cultural festival at <strong>Rungta International Skills University, Bhilai</strong>. Fill out the form below to register your participation.</p>
+    </header>
+    <hr>
+
+    <main>
+        <form action="#" method="post">
+            <p>
+                <label for="fullname"><strong>Participant Name:</strong></label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </p>
+
+            <p>
+                <label for="email"><strong>Email Address:</strong></label><br>
+                <input type="email" id="email" name="email" placeholder="example@rungta.ac.in" required>
+            </p>
+
+            <p>
+                <label for="phone"><strong>Phone Number:</strong></label><br>
+                <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+            </p>
+
+            <p>
+                <label for="dob"><strong>Date of Birth:</strong></label><br>
+                <input type="date" id="dob" name="dob" required>
+            </p>
+
+            <p>
+                <strong>Event Category:</strong><br>
+                <input type="radio" id="hackathon" name="category" value="Hackathon" required>
+                <label for="hackathon">AI & Web Hackathon</label><br>
+
+                <input type="radio" id="coding" name="category" value="Coding Challenge">
+                <label for="coding">Competitive Coding</label><br>
+
+                <input type="radio" id="robotics" name="category" value="Robotics">
+                <label for="robotics">Robo Race</label><br>
+
+                <input type="radio" id="quiz" name="category" value="Tech Quiz">
+                <label for="quiz">Tech Quiz</label>
+            </p>
+
+            <p>
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the event <strong>terms and conditions</strong> and code of conduct.</label>
+            </p>
+
+            <p>
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Reset Form</button>
+            </p>
+        </form>
+    </main>
+
+    <hr>
+    <footer>
+        <p><small>Web Development Laboratory (RU-100-01-00002-V2) - Practical 2</small></p>
+    </footer>
+</body>
+</html>
